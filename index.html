@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary The Creator | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MODAL DE FEEDBACK -->
+<div class="modal-overlay" id="modalFeedback">
+    <div class="modal-content">
+        <h3 id="modalTitulo">Título</h3>
+        <p id="modalMensagem">Mensagem</p>
+        <button class="modal-btn" onclick="fecharModal()">OK</button>
+    </div>
+</div>
+
+<div class="container">
+    <aside class="sidebar">
+        <h1 class="logo-text">MARY<span>®</span><br>THE CREATOR</h1>
+        <button class="theme-toggle" onclick="toggleTema()" id="btnTema">🌙</button>
+        <nav class="menu-lateral">
+            <a onclick="mostrarSecao(event, 'sobre')" class="nav-link ativo">SOBRE MIM</a>
+            <a onclick="mostrarSecao(event, 'formacao')" class="nav-link">FORMAÇÃO</a>
+            <a onclick="mostrarSecao(event, 'portfolio')" class="nav-link">PORTFÓLIO</a>
+            <a onclick="mostrarSecao(event, 'contato')" class="nav-link">CONTATO</a>
+        </nav>
+    </aside>
+
+    <main class="middle">
+        <div class="content-wrapper">
+            
+            <section id="sobre" class="secao ativa">
+                <span class="tag">SOBRE MIM</span>
+                <h2 class="title-big">Marya Eduarda.</h2>
+                <div class="text-p">
+                    <p><strong>Transformo ideias em soluções digitais.</strong></p>
+                    <br>
+                    <p>Sou estudante de Analise e Desenvolvimento de Sistemas e apaixonada por desenvolvimento e design de interfaces. Tenho interesse em criar experiências digitais que sejam intuitivas, funcionais e centradas no usuário.</p>
+                    <br>
+                    <p>Busco unir lógica, organização e criatividade para desenvolver soluções que realmente façam sentido no dia a dia das pessoas. Tenho experiência com HTML, CSS e JavaScript, além de conhecimentos em UX/UI Design, aplicando conceitos como Design Thinking e usabilidade.</p>
+                    <br>
+                    <p>Estou em constante evolução, sempre buscando aprender novas ferramentas, melhorar minhas habilidades e construir projetos que gerem impacto positivo.</p>
+                </div>
+            </section>
+
+            <section id="formacao" class="secao">
+                <span class="tag">FORMAÇÃO</span>
+                <h2 class="title-big">Formação.</h2>
+                <div class="text-p">
+                    <p>Atualmente estou em processo de formação na área de tecnologia, com foco em desenvolvimento web e design de interfaces.</p>
+                    <br>
+                    <p>Ao longo da minha jornada, venho desenvolvendo conhecimentos em:</p>
+                    <br>
+                    <p>• HTML5, CSS3 e JavaScript</p>
+                    <p>• Fundamentos de UX/UI Design</p>
+                    <p>• Estruturação de interfaces e fluxos de usuário</p>
+                    <p>• Metodologias ágeis, como Kanban</p>
+                    <p>• Lógica de programação</p>
+                    <br>
+                    <p>Também realizo cursos complementares voltados à experiência do usuário, buscando sempre aprimorar minha capacidade de criar soluções eficientes e bem estruturadas.</p>
+                    <br>
+                    <p>Tenho nível intermediário de inglês técnico, o que me permite estudar documentações e conteúdos da área.</p>
+                </div>
+            </section>
+
+            <section id="portfolio" class="secao">
+                <span class="tag">PORTFÓLIO</span>
+                <h2 class="title-big">Projetos.</h2>
+                <div class="text-p">
+                    <p>Durante meus estudos, desenvolvi projetos com foco em organização, usabilidade e experiência do usuário.</p>
+                    <br>
+                    <p>Entre eles, destaco:</p>
+                    <br>
+                    <p><strong>• Aplicativo de Gestão de Tempo</strong></p>
+                    <p>Projeto desenvolvido com base em pesquisas com usuários, utilizando conceitos de Design Thinking e organização de fluxo. O objetivo foi ajudar pessoas a organizarem melhor suas atividades diárias.</p>
+                    <br>
+                    <p><strong>• Protótipos de Interfaces (UX/UI)</strong></p>
+                    <p>Criação de layouts e experiências no Figma, focando em navegação intuitiva, hierarquia visual e clareza de informação.</p>
+                    <br>
+                    <p><strong>• Projetos Web</strong></p>
+                    <p>Desenvolvimento de páginas utilizando HTML, CSS e JavaScript, aplicando boas práticas de estrutura, estilo e interatividade.</p>
+                </div>
+            </section>
+
+            <section id="contato" class="secao">
+                <span class="tag">CONTATO</span>
+                <h2 class="title-big">Contato.</h2>
+                <div class="text-p">
+                    <p>Se quiser entrar em contato comigo, estou disponível através dos canais abaixo:</p>
+                    <br>
+                    <p><strong>Email:</strong> maryaeolivdev@email.com</p>
+                    <p><strong>LinkedIn:</strong> linkedin.com/in/maryaeoliv</p>
+                    <p><strong>GitHub:</strong> github.com/mary-the-creator</p>
+                    <p><strong>Behance:</strong> behance.net/maryaeoliveir</p>
+                    <br>
+                    <form id="form">
+                        <input type="text" id="nome" placeholder="NOME" class="input-line">
+                        <input type="email" id="email" placeholder="E-MAIL" class="input-line">
+                        <textarea id="mensagem" placeholder="SUA MENSAGEM" class="input-line"></textarea>
+                        <button type="submit" class="btn-lilac">ENVIAR</button>
+                    </form>
+                    <div id="feedback"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="right">
+        <div class="window-display">
+            <div class="status-bar">
+                <span>PROJECT_001</span>
+                <span>STATUS: BROWSING</span>
+            </div>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="slideAnterior()">❮</button>
+                <div class="carousel">
+                    <img src="1.png" class="slide active">
+                    <img src="2.png" class="slide">
+                    <img src="3.png" class="slide">
+                    <img src="4.png" class="slide">
+                    <img src="5.png" class="slide">
+                    <img src="6.png" class="slide">
+                </div>
+                <button class="carousel-btn next" onclick="proximoSlide()">❯</button>
+                <div class="carousel-dots">
+                    <span class="dot-line active" onclick="irSlide(0)"></span>
+                    <span class="dot-line" onclick="irSlide(1)"></span>
+                    <span class="dot-line" onclick="irSlide(2)"></span>
+                    <span class="dot-line" onclick="irSlide(3)"></span>
+                    <span class="dot-line" onclick="irSlide(4)"></span>
+                    <span class="dot-line" onclick="irSlide(5)"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
